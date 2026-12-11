@@ -1,0 +1,61 @@
+@import "tailwindcss";
+
+@keyframes belt-tread {
+  0% {
+    background-position: 0 0;
+  }
+  100% {
+    background-position: 48px 0;
+  }
+}
+
+@keyframes roller-spin {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes bulb-chase {
+  0%, 100% {
+    opacity: 1;
+    filter: drop-shadow(0 0 8px #fbbf24);
+  }
+  50% {
+    opacity: 0.35;
+    filter: none;
+  }
+}
+
+@keyframes float-item {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-4px);
+  }
+}
+
+.belt-surface {
+  background-image: repeating-linear-gradient(
+    90deg,
+    #1e293b 0px,
+    #1e293b 20px,
+    #334155 20px,
+    #334155 24px,
+    #0f172a 24px,
+    #0f172a 44px,
+    #475569 44px,
+    #475569 48px
+  );
+  background-size: 48px 100%;
+}
+
+.studio-grid-floor {
+  background-image: 
+    linear-gradient(to right, rgba(56, 189, 248, 0.14) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(236, 72, 153, 0.14) 1px, transparent 1px);
+  background-size: 40px 40px;
+}
